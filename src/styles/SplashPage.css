@@ -1,0 +1,268 @@
+/* frontend/src/styles/SplashPage.css */
+
+/* Reset and Base Styles for Splash Page */
+.splash-page * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== SPLASH PAGE STYLES ===== */
+.splash-page {
+  min-height: 100vh;
+  display: flex;
+  background: url('../assets/images/mountains.png') center center/cover no-repeat;
+  position: relative;
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Logo positioning - top left */
+.splash-header {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.splash-header .logo {
+  width: 60px;
+  height: auto;
+}
+
+.splash-header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+  letter-spacing: -1px;
+  margin: 0;
+}
+
+.splash-header p {
+  display: none; /* Hide the tagline to match wireframe */
+}
+
+/* Large text overlay on mountain - left side */
+.splash-page::before {
+  content: "TAKE YOUR WORK\ATO THE NEXT LEVEL";
+  position: absolute;
+  top: 40%;
+  left: 3rem;
+  font-size: 4rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: -2px;
+  line-height: 1;
+  white-space: pre-line;
+  z-index: 1;
+  max-width: 50%;
+}
+
+/* Auth section - right side, purple rounded rectangle */
+.splash-page .auth-section {
+  position: absolute;
+  right: 4rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 500px; /* Increased width */
+  max-height: 80vh; /* Prevent overflow */
+  overflow-y: auto; /* Add scroll if needed */
+  background: rgba(139, 126, 216, 0.9);
+  border-radius: 20px;
+  padding: 2.5rem; /* Adjusted padding */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Auth toggle styling */
+.splash-page .auth-toggle {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.splash-page .auth-toggle h2 {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.splash-page .auth-toggle p {
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+}
+
+/* Auth form styling */
+.splash-page .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.splash-page .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.splash-page .form-group input {
+  width: 100%;
+  padding: 1.2rem; /* Increased padding for larger inputs */
+  border: none;
+  border-radius: 6px; /* Slightly more rounded */
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.splash-page .form-group input:focus {
+  outline: none;
+  background: white;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5);
+}
+
+/* Error styling for signup form */
+.splash-page .form-group input.error {
+  border: 2px solid #ff6b6b;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.splash-page .error-message {
+  display: block;
+  color: #ff6b6b;
+  font-size: 0.8rem;
+  margin-top: 0.3rem;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 0.2rem 0.5rem;
+  border-radius: 3px;
+}
+
+/* Submit button styling */
+.splash-page button[type="submit"] {
+  width: 100%;
+  background: white;
+  color: #8b7ed8;
+  border: none;
+  padding: 1.2rem; /* Increased padding */
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.splash-page button[type="submit"]:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.splash-page button[type="submit"]:disabled {
+  background: rgba(255, 255, 255, 0.6);
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Auth footer styling */
+.splash-page .auth-footer {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.splash-page .auth-footer p {
+  color: white;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.splash-page .auth-footer button {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.splash-page .auth-footer button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: white;
+  transform: translateY(-1px);
+}
+
+/* Login form specific styles */
+.splash-page .login-form {
+  width: 100%;
+}
+
+.splash-page .login-form .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.splash-page .login-form input {
+  padding: 1.2rem; /* Increased padding for login form inputs */
+  font-size: 1.1rem; /* Larger font size */
+}
+
+/* Signup form specific styles */
+.splash-page .signup-form {
+  width: 100%;
+}
+
+.splash-page .signup-form header h2 {
+  display: none; /* Hide duplicate heading */
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .splash-page .auth-section {
+    width: 450px;
+    right: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .splash-page {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  
+  .splash-page::before {
+    display: none; /* Hide large text on mobile */
+  }
+  
+  .splash-header {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin-bottom: 2rem;
+  }
+  
+  .splash-page .auth-section {
+    position: relative;
+    top: auto;
+    right: auto;
+    transform: none;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}

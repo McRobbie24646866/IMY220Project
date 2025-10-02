@@ -1,0 +1,82 @@
+/* frontend/src/styles/HomePage.css */
+
+/* Reset and Base Styles (page-specific) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: url('../assets/images/mountains.png') center center/cover no-repeat;
+  background-color: #f0f4f8;
+}
+
+/* ===== HOME PAGE STYLING ===== */
+.home-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.home-content {
+  display: flex;
+  flex: 1;
+  padding: 1rem;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.recent-files-section,
+.friends-section,
+.projects-section {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 1rem;
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.recent-files-section {
+  width: 25%;
+}
+
+.friends-section {
+  width: 30%;
+}
+
+.projects-section {
+  width: 45%; /* Increased to prevent text overlap */
+}
+
+/* Feed Toggle Buttons Styling */
+.feed-toggle {
+  margin-bottom: 1rem; /* Space between toggle and feed content */
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.feed-toggle button {
+  padding: 0.5rem 1rem;
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.feed-toggle button:hover {
+  background-color: rgba(139, 126, 216, 0.1);
+}
+
+.feed-toggle button.active {
+  background-color: #8b7ed8;
+  color: white;
+  border-color: #8b7ed8;
+}

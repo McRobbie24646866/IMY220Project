@@ -1,0 +1,106 @@
+/* frontend/src/styles/FriendsList.css */
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Friends List Container */
+.friends-list {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Styling */
+.friends-list header {
+  margin-bottom: 1rem;
+}
+
+.friends-list header h3 {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+/* Grid Layout for Friends */
+.friends-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.friend-item {
+  padding: 2rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  min-height: 180px;
+  margin-bottom: 1rem;
+}
+
+.friend-item .profile-preview {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.remove-friend-btn {
+  background-color: #dc3545 !important;
+  color: white !important;
+  padding: 10px 20px !important;
+  border-radius: 6px !important;
+  border: none !important;
+  font-size: 14px !important;
+  cursor: pointer !important;
+  width: 100% !important;
+  font-weight: 500 !important;
+  margin-top: 16px !important;
+}
+
+/* Profile Avatar Styling */
+.profile-avatar img {
+  width: 80px; /* Reduced from 150px (default in ProfilePage.css) */
+  height: 80px; /* Reduced from 150px */
+  border-radius: 50%;
+  object-fit: cover; /* Ensures the image fits without distortion */
+}
+
+/* Profile Info Styling */
+.profile-info h4 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.profile-info .profile-bio {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.profile-info .profile-stats {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* Follow Button Styling */
+.profile-actions .follow-btn {
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  background-color: #8b7ed8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.profile-actions .follow-btn:hover {
+  background-color: #6f5ec6;
+}

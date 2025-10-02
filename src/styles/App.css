@@ -1,0 +1,678 @@
+/* frontend/src/styles/App.css */
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: url('../assets/images/mountains.png') center center/cover no-repeat;
+  background-color: #f0f4f8;
+}
+
+/* ===== HOME PAGE STYLING ===== */
+.home-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.home-content {
+  display: flex;
+  flex: 1;
+  padding: 1rem;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.recent-files-section,
+.friends-section,
+.projects-section {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 1rem;
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.recent-files-section {
+  width: 25%;
+}
+
+.friends-section {
+  width: 30%;
+}
+
+.projects-section {
+  width: 45%;
+}
+
+/* Project Preview Styling */
+.project-preview {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Regular form styles for other pages and not splash page */
+.form-group:not(.splash-page .form-group) label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+  text-transform: none;
+  font-size: 1rem;
+  letter-spacing: normal;
+  background: none;
+  padding: 0;
+  border-radius: 0;
+}
+
+.form-group:not(.splash-page .form-group) input,
+.form-group:not(.splash-page .form-group) textarea,
+.form-group:not(.splash-page .form-group) select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  background: white;
+  color: #333;
+}
+
+button:not(.splash-page button) {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:not(.splash-page button):hover {
+  background-color: #2980b9;
+}
+
+button:not(.splash-page button):disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+.files-tree {
+  font-family: monospace;
+}
+
+.file-item {
+  margin: 0.25rem 0;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem;
+  cursor: pointer;
+}
+
+.file-info:hover {
+  background-color: #f8f9fa;
+}
+
+.message {
+  border-left: 4px solid #3498db;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #f8f9fa;
+}
+
+.message.check-in {
+  border-left-color: #3498db;
+}
+
+.message.check-out {
+  border-left-color: #27ae60;
+}
+
+.message-header {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.file-badge {
+  background-color: #ecf0f1;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  margin-right: 0.5rem;
+}
+
+.recent-file-item,
+.friend-item,
+.project-preview {
+  background-color: rgba(211, 211, 211, 0.5);
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  border-radius: 4px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.project-preview {
+  height: 150px; /* Increased for better text spacing */
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-preview h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.project-preview p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.project-stats,
+.project-tags {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.project-tags .tag {
+  background-color: rgba(139, 126, 216, 0.3);
+  padding: 0.2rem 0.5rem;
+  margin-right: 0.3rem;
+  border-radius: 4px;
+  color: white;
+}
+
+/* Header Adjustments */
+.main-header {
+  background-color: rgba(44, 62, 80, 0.9);
+  color: white;
+  padding: 0.5rem 0;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.nav-brand .logo {
+  width: 50px; /* Slightly larger logo */
+  height: auto;
+}
+
+.search-section {
+  flex-grow: 1;
+  margin: 0 1rem;
+}
+
+.search-input .search-group {
+  width: 100%;
+}
+
+.search-input input.search-field {
+  width: 100%;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.search-input button {
+  display: none; /* Hide button for full-width input */
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* Space between projects and home */
+}
+
+.nav-links .nav-home,
+.nav-links .nav-projects {
+  color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-links .nav-home:hover,
+.nav-links .nav-projects:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* Space between signout and profile */
+}
+
+.nav-user .menu-button,
+.nav-user .user-button {
+  color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-user .menu-button:hover,
+.nav-user .user-button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+/* ===== PROFILE PAGE STYLING ===== */
+.profile-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.profile-content {
+  display: flex;
+  flex: 1;
+  padding: 1rem;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.profile-main {
+  width: 70%;
+}
+
+.profile-sidebar {
+  width: 30%;
+}
+
+.profile-card {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.profile-image img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-details h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.profile-bio {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.profile-meta span {
+  display: block;
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 0.3rem;
+}
+
+.profile-meta a {
+  color: #8b7ed8;
+  text-decoration: none;
+}
+
+.profile-meta a:hover {
+  text-decoration: underline;
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+  background-color: rgba(139, 126, 216, 0.1);
+  border-radius: 4px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-number {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.profile-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.profile-actions button {
+  background-color: rgba(44, 62, 80, 0.9);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.profile-actions button:hover {
+  background-color: rgba(44, 62, 80, 0.7);
+}
+
+.user-projects-list,
+.friends-list {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.projects-grid,
+.friends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.project-preview {
+  height: 200px; /* Adjusted for better visibility */
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.edit-profile {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.edit-profile form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.form-actions button {
+  background-color: rgba(44, 62, 80, 0.9);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form-actions button:hover {
+  background-color: rgba(44, 62, 80, 0.7);
+}
+
+/* ===== PROJECT PAGE STYLING ===== */
+.project-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.project-content {
+  display: flex;
+  flex: 1;
+  padding: 1rem;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.project-main {
+  width: 70%;
+}
+
+.project-sidebar {
+  width: 30%;
+}
+
+.project-detail {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.project-header h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.project-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 1.5rem;
+}
+
+.project-content section {
+  margin-bottom: 1.5rem;
+}
+
+.project-description h2,
+.project-technologies h3,
+.project-contributors h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.tech-tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.tech-tag {
+  background-color: rgba(139, 126, 216, 0.3);
+  color: white;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.contributors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contributor {
+  display: flex;
+  justify-content: space-between;
+}
+
+.contributor-name {
+  color: #333;
+}
+
+.contributor-role {
+  color: #888;
+}
+
+.project-actions {
+  margin-top: 1.5rem;
+}
+
+.project-actions button {
+  background-color: rgba(44, 62, 80, 0.9);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.project-actions button:hover {
+  background-color: rgba(44, 62, 80, 0.7);
+}
+
+.edit-project {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.edit-project form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.messages {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(139, 126, 216, 0.3);
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.messages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.message {
+  padding: 1rem;
+  border-left: 4px solid #3498db;
+  background-color: #f8f9fa;
+}
+
+.message.check-in {
+  border-left-color: #3498db;
+}
+
+.message.check-out {
+  border-left-color: #27ae60;
+}
+
+.message-header {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.message-content {
+  margin-left: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home-content,
+  .profile-content,
+  .project-content {
+    flex-direction: column;
+  }
+
+  .recent-files-section,
+  .friends-section,
+  .projects-section,
+  .profile-main,
+  .profile-sidebar,
+  .project-main,
+  .project-sidebar {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .main-nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .search-section {
+    width: 100%;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .nav-user {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .projects-grid,
+  .friends-grid {
+    grid-template-columns: 1fr;
+  }
+}
